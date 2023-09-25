@@ -6,7 +6,9 @@ Hier houden wij onze analyse fase bij!
 
 ## Team Canvas
 
-Wij hebben 
+Wij hebben samen een team canvas gemaakt in Figma. Hier hebben wij onze sterke punten en zwakke punten besproken. 
+
+<img width="1256" alt="Screenshot 2023-09-25 at 4 12 57 PM" src="https://github.com/Trisjan/lose-your-head-the-client-case/assets/106411511/d5fe800a-22e3-42c3-8baf-b29dbea432f3">
 
 
 ## Code Conventies
