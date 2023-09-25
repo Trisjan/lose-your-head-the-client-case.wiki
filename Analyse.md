@@ -4,8 +4,14 @@ Hier houden wij onze analyse fase bij!
 
 ***
 
+## Team Canvas
+
+Wij hebben 
+
 
 ## Code Conventies
+
+Wij hebben als team bij elkaar gezeten en de code conventies besproken. Dit maakt het voor ons makkelijker en overzichtelijker om samen te werken
 
 - Taal: Engels
 - We gaan gebruik maken van BEM voor de benaming van class names
