@@ -5,6 +5,7 @@ Hier kan je het process volgen van onze ontwerp fase! Van schetsen tot aan Figma
 **Inhoudsopgave:**
 
 * [Eerste Concept 🌷](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/Ontwerpen#eerste-concept)
+* Final Design 🌷
 
 ***
 
