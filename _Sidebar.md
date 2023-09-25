@@ -14,7 +14,7 @@ Onze wiki is ingedeeld volgens de developers lifecycle:
 <br>
 [🖌️ - Ontwerpen ](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/ontwerpen)
 <br>
-[🛠️ - Bouwen ](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/bouwen)
+[⚙️ - Bouwen](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/bouwen)
 <br>
 [📤 - Integreren ](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/integreren)
 <br>
