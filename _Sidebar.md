@@ -1,4 +1,4 @@
-# [Welkom in de wiki van Project OBA!](https://github.com/Trisjan/lose-your-head-the-client-case/wiki)
+# Welkom in de wiki van Project OBA!
 
 Hier kan je ons process van het project volgen! Ook is er in het Projects tab een planning te zien 😊
 
