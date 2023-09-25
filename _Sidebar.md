@@ -18,7 +18,7 @@ Onze wiki is ingedeeld volgens de developers lifecycle:
 <br>
 [📤 - Integreren ](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/integreren)
 <br>
-[⚙️ - Testen ](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/testen
+[⚙️ - Testen ](https://github.com/Trisjan/lose-your-head-the-client-case/wiki/testen)
 
 ***
 
