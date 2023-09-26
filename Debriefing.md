@@ -1,5 +1,3 @@
-# Debriefing
-
 ## Debriefing OBA-project
 
 ### Datum: 25 september 2023
