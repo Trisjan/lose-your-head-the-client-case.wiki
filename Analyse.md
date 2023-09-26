@@ -49,3 +49,4 @@ laptops:
 ```
 
 - We gebruiken REM
+- Gelijk pushen nadat je je werk af hebt!
