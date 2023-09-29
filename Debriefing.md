@@ -20,9 +20,13 @@ Joost (docent) - j.faber@hva.nl
 
 ## Contactgegevens: 
 Bedrijf: OBA, Openbare Bibliotheek Amsterdam 
+
 Contactpersoon: Mark Vos 
+
 E-mail: m.vos@oba.nl 
+
 Datum aanvraag: 26-9-2022 
+
 Datum oplevering: Einde sprint, 3 weken. 14 oktober 2022 
 
 
