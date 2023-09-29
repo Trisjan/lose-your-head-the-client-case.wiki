@@ -1,4 +1,4 @@
-# Design review met 28-09
+# Design review 28-09
 Op de dag van donderdag 28-09 hebben wij een teams meeting gehad met de opdrachtgever. Hierbij hebben wij onze design laten zien en kregen we feedback.
 
 ## Feedback op de designs
