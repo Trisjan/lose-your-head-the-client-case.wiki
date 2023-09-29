@@ -20,15 +20,14 @@ Joost (docent) - j.faber@hva.nl
 
 ## Contactgegevens: 
 Bedrijf: OBA, Openbare Bibliotheek Amsterdam 
-
+<br>
 Contactpersoon: Mark Vos 
-
+<br>
 E-mail: m.vos@oba.nl 
-
+<br>
 Datum aanvraag: 26-9-2022 
-
+<br>
 Datum oplevering: Einde sprint, 3 weken. 14 oktober 2022 
-
 
 ## Achtergrondinformatie: 
 De Stichting Openbare Bibliotheek Amsterdam (OBA) is een culturele instelling, die zich ten doel stelt het vrije verkeer van informatie in de Amsterdamse samenleving te bevorderen. De OBA is opgegeven als culturele algemeen nut beogende instelling (ANBI). 
