@@ -16,7 +16,8 @@ Op de dag van donderdag 28-09 hebben wij een teams meeting gehad met de opdracht
 Op de dag van vrijdag 13-10 hebben wij als team online een sprint review gehouden met de opdrachtgever. Hierbij kreeg iedereen individueel feedback
 
 ## Ivar
-
+- Printtegoed en beschikbare activiteiten toevoegen aan betalingenpagina.
+- Tellerstand abonnement toevoegen aan betalingenpagina.
 
 ## Feedback Trisjan
 
