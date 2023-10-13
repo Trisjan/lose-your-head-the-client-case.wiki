@@ -12,4 +12,14 @@ Op de dag van donderdag 28-09 hebben wij een teams meeting gehad met de opdracht
 - Bedenk of je altijd een assistent(chatbot) in beeld wil hebben.
 - Kijk naar een zoekomgeving, het ontbreekt in de mijnomgeving.
 
-# Testen
+# Sprint review 13/10
+Op de dag van vrijdag 13-10 hebben wij als team online een sprint review gehouden met de opdrachtgever. Hierbij kreeg iedereen individueel feedback
+
+## Ivar
+
+
+## Feedback Trisjan
+Tijdens de sprintreview hebben we als team ieder zijn eigen pagina gepresenteerd. Ik had de pagina Uitleengeschiedenis. Mark was er over het algemeen tevreden over maar had wel wat puntjes als feedback:
+- 
+
+## Emona
