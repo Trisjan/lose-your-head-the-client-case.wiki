@@ -19,7 +19,12 @@ Op de dag van vrijdag 13-10 hebben wij als team online een sprint review gehoude
 
 
 ## Feedback Trisjan
+
 Tijdens de sprintreview hebben we als team ieder zijn eigen pagina gepresenteerd. Ik had de pagina Uitleengeschiedenis. Mark was er over het algemeen tevreden over maar had wel wat puntjes als feedback:
-- 
+- Graag de uitleningen in een carrousel en niet in 2 rijen zodat je ook per categorie kan laten zien
+- Styling op orde maken
+- Gebruik de oba font
+- De knoppen anders maken
+- Maak een zoek functie om het gebruiksvriendelijker te maken
 
 ## Emona
