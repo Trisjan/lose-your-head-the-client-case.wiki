@@ -16,6 +16,12 @@ Wij hebben samen een team canvas gemaakt in Figma. Hier hebben wij onze sterke p
 ## Branches
 Als team hebben wij afgsproken om in branches te werken. Dit om merge conflicts tijdens het pushen te voorkomen. Door het gebruik van een branch kan je later een pull request maken naar de main en overduidelijk zien waar de merge conflicten zich ontstaan en deze stapsgewijs oplossen
 
+## Fysieke code sessies
+Als team hadden we afgesproken om elkaar op minimaal 1 van de 2 differentiatiedagen te zien om samen te zitten en live te coderen.
+
+<img src="https://github.com/Trisjan/lose-your-head-the-client-case/assets/74552944/98664cf0-1af5-44fd-94b6-9f7568cbed9e" width=30%>
+<img src="https://github.com/Trisjan/lose-your-head-the-client-case/assets/74552944/fa6a7f64-c317-42d0-9ce0-18f4462653a2" width=30%>
+
 ## Code Conventies
 
 Wij hebben als team bij elkaar gezeten en de code conventies besproken. Dit maakt het voor ons makkelijker en overzichtelijker om samen te werken
