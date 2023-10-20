@@ -12,6 +12,14 @@ Hier kan je het process volgen van onze ontwerp fase! Van schetsen tot aan Figma
 
 ***
 
+# Data model
+Wij hebben een data model gemaakt voor een profiel om te zien hoe we dit vorm zouden geven in hygraph
+
+![image](https://github.com/Trisjan/lose-your-head-the-client-case/assets/74552944/128cd159-8e15-45f3-9e5b-7364a92261cc)
+
+
+***
+
 # Eerste Concept
 
 Dit is het eerste concept van het design dat wij hebben gemaakt. Er kan altijd nog een verandering komen na feedback.
