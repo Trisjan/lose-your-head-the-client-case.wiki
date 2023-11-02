@@ -42,7 +42,7 @@ In Figma heb ik een design gemaakt voor de leeslijst van een OBA lid. Het is de 
 
 
 ## Uitleningen design (Trisjan)
-In figma heb ik een design gemaakt van de uitleningen pagina. Het is de bedoeling dat de user een overzicht heeft van de uitleningen die er momenteel in zijn gang zijn heeft. Hierbij moet er ook een optie zitten waarbij de user het boek kan verlengen.
+In figma heb ik een design gemaakt van de uitleningen pagina. Het is de bedoeling dat de user een overzicht heeft van de uitleningen die er momenteel in zijn gang zijn heeft. Hierbij moet er ook een optie zitten waarbij de user het boek kan verlengen. Ik kreeg hierbij hulp van een teamlid (Eliza)
 
 ### Desktop design
 Hieronder is het design van de desktop versie te zien. Ik heb gekozen voor een 2-koloms layout omdat ik 3 te druk vond en daar door ook ervoor kon zorgen dat de items te klein worden op het scherm.
