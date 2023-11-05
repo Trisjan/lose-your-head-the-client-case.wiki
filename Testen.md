@@ -33,3 +33,5 @@ Tijdens de sprintreview hebben we als team ieder zijn eigen pagina gepresenteerd
 - Maak een zoek functie om het gebruiksvriendelijker te maken
 
 ## Emona
+- Minder vakken
+- Mag wat meer speels
